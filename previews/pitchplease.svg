@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="A guitar tuner on the A string swings from 18 cents flat to centred and reads A, in tune">
+<title>A guitar tuner on the A string swings from 18 cents flat to centred and reads A, in tune</title><style>
+.bg{fill:#f4f5f7}
+.box{fill:#fff;stroke:#d5d8de;stroke-width:2}
+.term{fill:#1f2328;stroke:none}
+.hl{fill:none;stroke:#2563eb;stroke-width:3}
+.okl{fill:none;stroke:#16a34a;stroke-width:3}.badl{fill:none;stroke:#dc2626;stroke-width:3}.runl{fill:none;stroke:#d97706;stroke-width:3}
+.okb{fill:#e8f6ee;stroke:#16a34a;stroke-width:2.5}
+.badb{fill:#fdecec;stroke:#dc2626;stroke-width:2.5}
+.runb{fill:#fff6e0;stroke:#d97706;stroke-width:2.5}
+.t{font:600 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328}
+.s{font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6b7280}
+.tt{font:500 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}
+.ok{fill:#16a34a}.bad{fill:#dc2626}.acc{fill:#2563eb}
+text.ok,text.bad,text.acc{font:700 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.ln{stroke:#c2c7cf;stroke-width:2.5;fill:none}
+.lnacc{stroke:#2563eb;stroke-width:3;fill:none}
+.wave{stroke:#2563eb;stroke-width:3.5;fill:none;stroke-linecap:round}
+.dot{fill:#2563eb}
+.cell{fill:#eceef2}
+.ic{fill:#374151}.ics{fill:none;stroke:#374151;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.ics.thin{stroke-width:2}
+.icb{fill:#fff}.icw{fill:#fff;stroke:#d5d8de;stroke-width:1.5}
+.icT{font:800 19px -apple-system,Helvetica,Arial,sans-serif;fill:#374151}
+.gG{font:800 23px -apple-system,Helvetica,Arial,sans-serif;fill:#4285f4}
+.cone{fill:#2563eb;opacity:.14}
+.crack{stroke:#4b5563;stroke-width:3;fill:none;stroke-linejoin:round}
+.wall{fill:#e3e5ea;stroke:#cfd3da;stroke-width:2}
+.ndl{stroke:#1f2328;stroke-width:4;stroke-linecap:round}
+text.run{font:700 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#d97706}
+text.okt{font:700 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#16a34a}
+.big{font:700 22px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328}
+.bigacc{font:700 22px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2563eb}
+
+@media (prefers-color-scheme:dark){
+.bg{fill:#19191d}
+.box{fill:#232329;stroke:#3a3a42}
+.term{fill:#0d0d10}
+.hl,.lnacc{stroke:#6ea8ff}.wave{stroke:#6ea8ff}
+.okl{stroke:#22c55e}.badl{stroke:#ef4444}.runl{stroke:#f59e0b}
+.okb{fill:#12301f;stroke:#22c55e}.badb{fill:#3a1414;stroke:#ef4444}.runb{fill:#33270c;stroke:#f59e0b}
+.t{fill:#ededed}.s{fill:#9a9aa0}
+.ok{fill:#22c55e}.bad{fill:#ef4444}.acc,.dot{fill:#6ea8ff}
+.ln{stroke:#4a4a52}.cell{fill:#2c2c33}
+.ic{fill:#d4d4d8}.ics{stroke:#d4d4d8}.icb{fill:#232329}.icw{fill:#fff;stroke:none}.icT{fill:#d4d4d8}
+.cone{fill:#6ea8ff;opacity:.18}.crack{stroke:#a1a1aa}.wall{fill:#26262c;stroke:#3a3a42}
+.ndl{stroke:#ededed}text.run{fill:#f59e0b}text.okt{fill:#22c55e}.big{fill:#ededed}.bigacc{fill:#6ea8ff}
+}
+</style>
+<rect width="640" height="400" class="bg"/>
+<circle cx="160" cy="52" r="24" class="box"/><text x="160" y="60" class="big" text-anchor="middle">E</text><circle cx="224" cy="52" r="24" class="box"/><circle cx="224" cy="52" r="24" class="hl"/><text x="224" y="60" class="bigacc" text-anchor="middle">A</text><circle cx="288" cy="52" r="24" class="box"/><text x="288" y="60" class="big" text-anchor="middle">D</text><circle cx="352" cy="52" r="24" class="box"/><text x="352" y="60" class="big" text-anchor="middle">G</text><circle cx="416" cy="52" r="24" class="box"/><text x="416" y="60" class="big" text-anchor="middle">B</text><circle cx="480" cy="52" r="24" class="box"/><text x="480" y="60" class="big" text-anchor="middle">E</text><path d="M172.8 215 A170 170 0 0 1 467.2 215" class="ln" stroke-width="6"/><path d="M235 152.8 L242 164.9 M405 152.8 L398 164.9" class="ln"/><path d="M305.2 130.6 A170 170 0 0 1 334.8 130.6" class="okl" stroke-width="8" opacity=".35"/><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.55;0.5875;0.9;0.9375;1"/><path d="M305.2 130.6 A170 170 0 0 1 334.8 130.6" class="okl" stroke-width="8"/></g><text x="164" y="246" class="s" text-anchor="end">flat</text><text x="476" y="246" class="s">sharp</text><line x1="320" y1="300" x2="320" y2="146" class="ndl"><animateTransform attributeName="transform" type="rotate" dur="8s" repeatCount="indefinite" values="-38 320 300;-21.6 320 300;-21.6 320 300;0 320 300;0 320 300;-38 320 300" keyTimes="0;0.12;0.4;0.55;0.95;1"/></line><circle cx="320" cy="300" r="10" class="ic"/><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.1575;0.42;0.4575;1"/><rect x="262" y="324" width="116" height="40" rx="20" class="runb"/><text x="320" y="351" class="run" text-anchor="middle">-18¢</text></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.55;0.5875;0.9;0.9375;1"/><rect x="222" y="324" width="196" height="40" rx="20" class="okb"/><text x="320" y="351" class="okt" text-anchor="middle">A · in tune</text></g><text x="320" y="392" class="s" text-anchor="middle">audio stays on your device</text>
+</svg>

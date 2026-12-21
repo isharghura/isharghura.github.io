@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Three AI apps share one memory passport over MCP: Claude Code reads your preferences, and Cursor asks to send a LinkedIn message, which waits in your inbox until you approve it">
+<title>Three AI apps share one memory passport over MCP: Claude Code reads your preferences, and Cursor asks to send a LinkedIn message, which waits in your inbox until you approve it</title><style>
+.bg{fill:#f4f5f7}
+.box{fill:#fff;stroke:#d5d8de;stroke-width:2}
+.term{fill:#1f2328;stroke:none}
+.hl{fill:none;stroke:#2563eb;stroke-width:3}
+.okl{fill:none;stroke:#16a34a;stroke-width:3}.badl{fill:none;stroke:#dc2626;stroke-width:3}.runl{fill:none;stroke:#d97706;stroke-width:3}
+.okb{fill:#e8f6ee;stroke:#16a34a;stroke-width:2.5}
+.badb{fill:#fdecec;stroke:#dc2626;stroke-width:2.5}
+.runb{fill:#fff6e0;stroke:#d97706;stroke-width:2.5}
+.t{font:600 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328}
+.s{font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6b7280}
+.tt{font:500 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}
+.ok{fill:#16a34a}.bad{fill:#dc2626}.acc{fill:#2563eb}
+text.ok,text.bad,text.acc{font:700 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.ln{stroke:#c2c7cf;stroke-width:2.5;fill:none}
+.lnacc{stroke:#2563eb;stroke-width:3;fill:none}
+.wave{stroke:#2563eb;stroke-width:3.5;fill:none;stroke-linecap:round}
+.dot{fill:#2563eb}
+.cell{fill:#eceef2}
+.ic{fill:#374151}.ics{fill:none;stroke:#374151;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.ics.thin{stroke-width:2}
+.icb{fill:#fff}.icw{fill:#fff;stroke:#d5d8de;stroke-width:1.5}
+.icT{font:800 19px -apple-system,Helvetica,Arial,sans-serif;fill:#374151}
+.gG{font:800 23px -apple-system,Helvetica,Arial,sans-serif;fill:#4285f4}
+.cone{fill:#2563eb;opacity:.14}
+.crack{stroke:#4b5563;stroke-width:3;fill:none;stroke-linejoin:round}
+.wall{fill:#e3e5ea;stroke:#cfd3da;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#19191d}
+.box{fill:#232329;stroke:#3a3a42}
+.term{fill:#0d0d10}
+.hl,.lnacc{stroke:#6ea8ff}.wave{stroke:#6ea8ff}
+.okl{stroke:#22c55e}.badl{stroke:#ef4444}.runl{stroke:#f59e0b}
+.okb{fill:#12301f;stroke:#22c55e}.badb{fill:#3a1414;stroke:#ef4444}.runb{fill:#33270c;stroke:#f59e0b}
+.t{fill:#ededed}.s{fill:#9a9aa0}
+.ok{fill:#22c55e}.bad{fill:#ef4444}.acc,.dot{fill:#6ea8ff}
+.ln{stroke:#4a4a52}.cell{fill:#2c2c33}
+.ic{fill:#d4d4d8}.ics{stroke:#d4d4d8}.icb{fill:#232329}.icw{fill:#fff;stroke:none}.icT{fill:#d4d4d8}
+.cone{fill:#6ea8ff;opacity:.18}.crack{stroke:#a1a1aa}.wall{fill:#26262c;stroke:#3a3a42}
+}
+</style>
+<rect width="640" height="400" class="bg"/>
+<rect x="16" y="42" width="168" height="56" rx="12" class="box"/><text x="100" y="76" class="t" text-anchor="middle">Claude Code</text><path d="M184 70 L236 70" class="ln"/><rect x="16" y="142" width="168" height="56" rx="12" class="box"/><text x="100" y="176" class="t" text-anchor="middle">Cursor</text><path d="M184 170 L236 170" class="ln"/><rect x="16" y="242" width="168" height="56" rx="12" class="box"/><text x="100" y="276" class="t" text-anchor="middle">Codex</text><path d="M184 270 L236 270" class="ln"/><text x="210" y="32" class="s" text-anchor="middle">MCP</text><rect x="236" y="34" width="168" height="296" rx="14" class="box"/><text x="320" y="66" class="t" text-anchor="middle">passport</text><rect x="256" y="78" width="128" height="40" rx="8" class="cell"/><text x="320" y="104" class="s" text-anchor="middle">work</text><rect x="256" y="138" width="128" height="40" rx="8" class="cell"/><text x="320" y="164" class="s" text-anchor="middle">prefs</text><rect x="256" y="198" width="128" height="40" rx="8" class="cell"/><text x="320" y="224" class="s" text-anchor="middle">people</text><rect x="256" y="258" width="128" height="40" rx="8" class="cell"/><text x="320" y="284" class="s" text-anchor="middle">tasks</text><rect x="440" y="34" width="184" height="296" rx="14" class="box"/><text x="532" y="66" class="t" text-anchor="middle">inbox</text><path d="M404 170 L440 170" class="ln"/><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0625;0.1;0.9;0.9375;1"/><path d="M184 70 L236 70" class="okl"/><rect x="256" y="138" width="128" height="40" rx="8" class="okb"/><text x="320" y="164" class="ok" text-anchor="middle">prefs</text></g><circle r="6" class="ok" opacity="0"><animateMotion dur="8s" repeatCount="indefinite" path="M320 158 L236 70 L184 70" keyPoints="0;0;1;1" keyTimes="0;0.1;0.2;1" calcMode="linear"/><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1;0.104;0.2;0.204;1"/></circle><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2;0.2375;0.9;0.9375;1"/><rect x="40" y="8" width="120" height="30" rx="15" class="okb"/><text x="100" y="29" class="ok" text-anchor="middle">read ✓</text></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3;0.3375;0.9;0.9375;1"/><path d="M184 170 L236 170" class="runl"/><path d="M404 170 L440 170" class="runl"/></g><circle r="6" class="acc" opacity="0"><animateMotion dur="8s" repeatCount="indefinite" path="M184 170 L440 170" keyPoints="0;0;1;1" keyTimes="0;0.3375;0.45;1" calcMode="linear"/><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3375;0.3415;0.45;0.454;1"/></circle><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.45;0.4875;0.9;0.9375;1"/><rect x="456" y="96" width="152" height="96" rx="10" class="runb"/><text x="532" y="130" class="t" text-anchor="middle">send</text><text x="532" y="156" class="t" text-anchor="middle">LinkedIn</text><text x="532" y="180" class="s" text-anchor="middle">message</text></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5;0.5375;0.9;0.9375;1"/><rect x="468" y="212" width="128" height="44" rx="22" class="box"/><text x="532" y="240" class="t" text-anchor="middle">Approve</text></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6625;0.7;0.9;0.9375;1"/><rect x="468" y="212" width="128" height="44" rx="22" class="okb"/><text x="532" y="240" class="ok" text-anchor="middle">approved ✓</text></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.725;0.7625;0.9;0.9375;1"/><text x="532" y="296" class="s" text-anchor="middle">sent for you</text></g><text x="320" y="376" class="s" text-anchor="middle">one memory, any AI, you approve</text>
+</svg>

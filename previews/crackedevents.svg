@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="City chips toggle on, upcoming hackathons fill in with their dates and sources, and a duplicate listing from two sites merges into one row">
+<title>City chips toggle on, upcoming hackathons fill in with their dates and sources, and a duplicate listing from two sites merges into one row</title><style>
+.bg{fill:#f4f5f7}
+.box{fill:#fff;stroke:#d5d8de;stroke-width:2}
+.term{fill:#1f2328;stroke:none}
+.hl{fill:none;stroke:#2563eb;stroke-width:3}
+.okl{fill:none;stroke:#16a34a;stroke-width:3}.badl{fill:none;stroke:#dc2626;stroke-width:3}.runl{fill:none;stroke:#d97706;stroke-width:3}
+.okb{fill:#e8f6ee;stroke:#16a34a;stroke-width:2.5}
+.badb{fill:#fdecec;stroke:#dc2626;stroke-width:2.5}
+.runb{fill:#fff6e0;stroke:#d97706;stroke-width:2.5}
+.t{font:600 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328}
+.s{font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6b7280}
+.tt{font:500 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}
+.ok{fill:#16a34a}.bad{fill:#dc2626}.acc{fill:#2563eb}
+text.ok,text.bad,text.acc{font:700 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.ln{stroke:#c2c7cf;stroke-width:2.5;fill:none}
+.lnacc{stroke:#2563eb;stroke-width:3;fill:none}
+.wave{stroke:#2563eb;stroke-width:3.5;fill:none;stroke-linecap:round}
+.dot{fill:#2563eb}
+.cell{fill:#eceef2}
+.ic{fill:#374151}.ics{fill:none;stroke:#374151;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.ics.thin{stroke-width:2}
+.icb{fill:#fff}.icw{fill:#fff;stroke:#d5d8de;stroke-width:1.5}
+.icT{font:800 19px -apple-system,Helvetica,Arial,sans-serif;fill:#374151}
+.gG{font:800 23px -apple-system,Helvetica,Arial,sans-serif;fill:#4285f4}
+.cone{fill:#2563eb;opacity:.14}
+.crack{stroke:#4b5563;stroke-width:3;fill:none;stroke-linejoin:round}
+.wall{fill:#e3e5ea;stroke:#cfd3da;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#19191d}
+.box{fill:#232329;stroke:#3a3a42}
+.term{fill:#0d0d10}
+.hl,.lnacc{stroke:#6ea8ff}.wave{stroke:#6ea8ff}
+.okl{stroke:#22c55e}.badl{stroke:#ef4444}.runl{stroke:#f59e0b}
+.okb{fill:#12301f;stroke:#22c55e}.badb{fill:#3a1414;stroke:#ef4444}.runb{fill:#33270c;stroke:#f59e0b}
+.t{fill:#ededed}.s{fill:#9a9aa0}
+.ok{fill:#22c55e}.bad{fill:#ef4444}.acc,.dot{fill:#6ea8ff}
+.ln{stroke:#4a4a52}.cell{fill:#2c2c33}
+.ic{fill:#d4d4d8}.ics{stroke:#d4d4d8}.icb{fill:#232329}.icw{fill:#fff;stroke:none}.icT{fill:#d4d4d8}
+.cone{fill:#6ea8ff;opacity:.18}.crack{stroke:#a1a1aa}.wall{fill:#26262c;stroke:#3a3a42}
+}
+</style>
+<rect width="640" height="400" class="bg"/><rect x="24" y="22" width="96" height="40" rx="20" class="box"/><rect x="132" y="22" width="108" height="40" rx="20" class="box"/><rect x="252" y="22" width="56" height="40" rx="20" class="box"/><rect x="132" y="22" width="108" height="40" rx="20" class="cone"/><rect x="132" y="22" width="108" height="40" rx="20" class="hl"/><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.06;0.09;0.9;0.9375;1"/><rect x="24" y="22" width="96" height="40" rx="20" class="cone"/><rect x="24" y="22" width="96" height="40" rx="20" class="hl"/></g><text x="72" y="48" class="t" text-anchor="middle">Ottawa</text><text x="186" y="48" class="t" text-anchor="middle">Toronto</text><text x="280" y="48" class="t" text-anchor="middle">SF</text><rect x="24" y="78" width="592" height="280" rx="14" class="box"/><path d="M40 148 H600 M40 212 H600 M40 276 H600" class="ln" stroke-width="1.5"/><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.16;0.9;0.9375;1"/><text x="44" y="117" class="s">JAN 09</text><text x="124" y="117" class="t">DeltaHacks</text><g transform="translate(-96 0)"><animateTransform attributeName="transform" type="translate" dur="8s" repeatCount="indefinite" values="0 0;0 0;-96 0;-96 0" keyTimes="0;0.34;0.38;1"/><rect x="548" y="96" width="52" height="28" rx="14" class="cell"/><text x="574" y="115" class="s" text-anchor="middle">MLH</text></g></g><g opacity="0" id="dup"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2;0.24;0.32;0.38;1"/><g><animateTransform attributeName="transform" type="translate" dur="8s" repeatCount="indefinite" values="0 0;0 0;0 -64;0 -64" keyTimes="0;0.32;0.38;1"/><rect x="32" y="154" width="576" height="52" rx="10" class="runb"/><text x="44" y="181" class="s">JAN 09</text><text x="124" y="181" class="t">DeltaHacks</text><rect x="512" y="160" width="88" height="28" rx="14" class="cell"/><text x="556" y="179" class="s" text-anchor="middle">Devpost</text></g></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.36;0.4;0.9;0.9375;1"/><rect x="512" y="96" width="88" height="28" rx="14" class="cell"/><text x="556" y="115" class="s" text-anchor="middle">Devpost</text></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.46;0.5;0.9;0.9375;1"/><text x="44" y="181" class="s">JAN 15</text><text x="124" y="181" class="t">uOttaHack</text><rect x="548" y="160" width="52" height="28" rx="14" class="cell"/><text x="574" y="179" class="s" text-anchor="middle">MLH</text></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.54;0.58;0.9;0.9375;1"/><text x="44" y="245" class="s">FEB 20</text><text x="124" y="245" class="t">AI demo night</text><rect x="538" y="224" width="62" height="28" rx="14" class="cell"/><text x="569" y="243" class="s" text-anchor="middle">Luma</text></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.62;0.66;0.9;0.9375;1"/><text x="44" y="309" class="s">MAR 06</text><text x="124" y="309" class="t">Robotics hackathon</text><rect x="512" y="288" width="88" height="28" rx="14" class="cell"/><text x="556" y="307" class="s" text-anchor="middle">Devpost</text></g><text x="320" y="386" class="s" text-anchor="middle">every in-person hackathon near you</text></svg>

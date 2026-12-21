@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="A login with no password field: pat bowls a gutter ball, the swing trace matches the one on file, and the password is accepted at 88 out of 100">
+<title>A login with no password field: pat bowls a gutter ball, the swing trace matches the one on file, and the password is accepted at 88 out of 100</title><style>
+.bg{fill:#f4f5f7}
+.box{fill:#fff;stroke:#d5d8de;stroke-width:2}
+.term{fill:#1f2328;stroke:none}
+.hl{fill:none;stroke:#2563eb;stroke-width:3}
+.okl{fill:none;stroke:#16a34a;stroke-width:3}.badl{fill:none;stroke:#dc2626;stroke-width:3}.runl{fill:none;stroke:#d97706;stroke-width:3}
+.okb{fill:#e8f6ee;stroke:#16a34a;stroke-width:2.5}
+.badb{fill:#fdecec;stroke:#dc2626;stroke-width:2.5}
+.runb{fill:#fff6e0;stroke:#d97706;stroke-width:2.5}
+.t{font:600 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328}
+.s{font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6b7280}
+.tt{font:500 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}
+.ok{fill:#16a34a}.bad{fill:#dc2626}.acc{fill:#2563eb}
+text.ok,text.bad,text.acc{font:700 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.ln{stroke:#c2c7cf;stroke-width:2.5;fill:none}
+.lnacc{stroke:#2563eb;stroke-width:3;fill:none}
+.wave{stroke:#2563eb;stroke-width:3.5;fill:none;stroke-linecap:round}
+.dot{fill:#2563eb}
+.cell{fill:#eceef2}
+.ic{fill:#374151}.ics{fill:none;stroke:#374151;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.ics.thin{stroke-width:2}
+.icb{fill:#fff}.icw{fill:#fff;stroke:#d5d8de;stroke-width:1.5}
+.icT{font:800 19px -apple-system,Helvetica,Arial,sans-serif;fill:#374151}
+.gG{font:800 23px -apple-system,Helvetica,Arial,sans-serif;fill:#4285f4}
+.cone{fill:#2563eb;opacity:.14}
+.crack{stroke:#4b5563;stroke-width:3;fill:none;stroke-linejoin:round}
+.wall{fill:#e3e5ea;stroke:#cfd3da;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.bg{fill:#19191d}
+.box{fill:#232329;stroke:#3a3a42}
+.term{fill:#0d0d10}
+.hl,.lnacc{stroke:#6ea8ff}.wave{stroke:#6ea8ff}
+.okl{stroke:#22c55e}.badl{stroke:#ef4444}.runl{stroke:#f59e0b}
+.okb{fill:#12301f;stroke:#22c55e}.badb{fill:#3a1414;stroke:#ef4444}.runb{fill:#33270c;stroke:#f59e0b}
+.t{fill:#ededed}.s{fill:#9a9aa0}
+.ok{fill:#22c55e}.bad{fill:#ef4444}.acc,.dot{fill:#6ea8ff}
+.ln{stroke:#4a4a52}.cell{fill:#2c2c33}
+.ic{fill:#d4d4d8}.ics{stroke:#d4d4d8}.icb{fill:#232329}.icw{fill:#fff;stroke:none}.icT{fill:#d4d4d8}
+.cone{fill:#6ea8ff;opacity:.18}.crack{stroke:#a1a1aa}.wall{fill:#26262c;stroke:#3a3a42}
+}
+</style>
+<rect width="640" height="400" class="bg"/><rect x="24" y="24" width="280" height="160" rx="14" class="box"/><text x="44" y="56" class="t">sign in</text><rect x="44" y="72" width="240" height="40" rx="8" class="cell"/><text x="58" y="98" class="s">username</text><text x="150" y="99" class="t">pat</text><rect x="44" y="126" width="240" height="40" rx="8" class="hl" stroke-dasharray="6 6"/><text x="164" y="152" class="s" text-anchor="middle">no field. bowl it.</text><rect x="24" y="200" width="280" height="84" rx="6" class="wall"/><rect x="24" y="210" width="280" height="56" class="cell"/><path d="M40 238 H250" class="ln" stroke-dasharray="4 10"/><circle cx="276" cy="226" r="4.5" class="box"/><circle cx="276" cy="238" r="4.5" class="box"/><circle cx="276" cy="250" r="4.5" class="box"/><circle cx="286" cy="232" r="4.5" class="box"/><circle cx="286" cy="244" r="4.5" class="box"/><circle cx="294" cy="238" r="4.5" class="box"/><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.02;0.05;0.9;0.9375;1"/><circle r="8" class="ic" cx="262" cy="275"><animate attributeName="cx" dur="8s" repeatCount="indefinite" values="48;48;150;222;262;262" keyTimes="0;0.12;0.27;0.36;0.44;1"/><animate attributeName="cy" dur="8s" repeatCount="indefinite" values="238;238;241;258;275;275" keyTimes="0;0.12;0.27;0.36;0.44;1"/></circle></g><rect x="328" y="24" width="288" height="260" rx="14" class="box"/><text x="348" y="56" class="t">your swing</text><path d="M348 182 C372 182 384 124 412 112 S452 204 482 212 S530 92 556 100 S588 170 596 166" class="ln"/><g><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.9;0.9375;1"/><path d="M348 186 C374 185 388 132 416 120 S456 198 486 205 S532 100 558 108 S588 174 596 171" class="lnacc" stroke-dasharray="600"><animate attributeName="stroke-dashoffset" dur="8s" repeatCount="indefinite" values="600;600;0;0" keyTimes="0;0.12;0.42;1"/></path></g><path d="M348 262 H372" class="ln"/><text x="380" y="267" class="s">on file</text><path d="M470 262 H494" class="lnacc"/><text x="502" y="267" class="s">this bowl</text><rect x="24" y="300" width="592" height="84" rx="14" class="box"/><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.47;0.51;0.9;0.9375;1"/><text x="44" y="336" class="t">gutter ball</text><text x="44" y="362" class="s">not considered</text></g><g opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6;0.64;0.9;0.9375;1"/><rect x="304" y="316" width="296" height="52" rx="26" class="okb"/><text x="452" y="348" class="ok" text-anchor="middle">Password accepted · 88/100</text></g></svg>

@@ -219,6 +219,14 @@ a.card:hover {
     margin-top: 6px;
 }
 
+.card-body > h3 + .org {
+    margin-top: 2px;
+}
+
+.card-body > .org + p {
+    margin-top: 8px;
+}
+
 /* Also list */
 .also-title {
     font-size: 15px;
