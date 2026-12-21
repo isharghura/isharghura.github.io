@@ -28,7 +28,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
         });
     }, { rootMargin: '0px 0px -40px 0px' });
 
-    document.querySelectorAll('.card, .also, .guitar').forEach(el => {
+    document.querySelectorAll('.card, .jobs, .also, .guitar').forEach(el => {
         el.classList.add('reveal');
         observer.observe(el);
     });

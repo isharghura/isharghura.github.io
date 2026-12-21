@@ -180,33 +180,8 @@ a.card:hover {
     padding: 16px 18px 18px;
 }
 
-/* Chalkalong spans the row: demo on the left, text on the right */
-.card.feature {
-    grid-column: 1 / -1;
-    flex-direction: row;
-}
-
-.card.feature .preview {
-    width: 55%;
-    flex-shrink: 0;
-    border-bottom: 0;
-    border-right: 1px solid var(--border);
-}
-
-.card.feature .card-body {
-    align-self: center;
-    padding: 24px 28px;
-}
-
 video.preview {
     object-position: center;
-}
-
-.card-head {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 10px;
 }
 
 .logo {
@@ -249,6 +224,87 @@ video.preview {
     margin-top: 8px;
 }
 
+/* Experience list */
+.jobs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: 760px;
+}
+
+.job {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 16px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.job:first-child {
+    padding-top: 0;
+}
+
+.job .logo {
+    width: 40px;
+    height: 40px;
+    margin-top: 2px;
+}
+
+.job-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0 16px;
+}
+
+.job h3 {
+    font-size: 16px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.job h3 a {
+    color: var(--text);
+}
+
+.job h3 a:hover {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.dates {
+    font-size: 14px;
+    color: var(--muted);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.role {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.desc {
+    font-size: 15px;
+    color: var(--muted);
+    margin: 2px 0 0;
+}
+
+.role .dates::before {
+    content: "· ";
+}
+
+.desc + .role {
+    margin-top: 12px;
+}
+
+.desc strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
 /* Also list */
 .also-title {
     font-size: 15px;
@@ -259,7 +315,7 @@ video.preview {
     list-style: none;
     margin: 0;
     padding: 0;
-    max-width: 640px;
+    max-width: 760px;
 }
 
 .also li {
@@ -368,18 +424,12 @@ a.card.reveal.visible:hover {
         grid-template-columns: 1fr;
     }
 
-    .card.feature {
-        flex-direction: column;
+    .role .dates {
+        display: block;
     }
 
-    .card.feature .preview {
-        width: 100%;
-        border-right: 0;
-        border-bottom: 1px solid var(--border);
-    }
-
-    .card.feature .card-body {
-        padding: 16px 18px 18px;
+    .role .dates::before {
+        content: none;
     }
 
     .email {
