@@ -34,10 +34,20 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
     });
 }
 
-// Respect reduced motion: show the poster instead of playing demo videos
-if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll('video[autoplay]').forEach(video => {
-        video.removeAttribute('autoplay');
-        video.pause();
-    });
+// Play demo videos only while they're on screen, so they load lazily and
+// don't all run at once. With reduced motion, the posters stay still.
+const demos = document.querySelectorAll('video.preview');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const play = video => video.play().catch(() => {});
+    if ('IntersectionObserver' in window) {
+        const watcher = new IntersectionObserver(entries => {
+            entries.forEach(({ target, isIntersecting }) => {
+                if (isIntersecting) play(target);
+                else target.pause();
+            });
+        }, { rootMargin: '200px 0px', threshold: 0.01 });
+        demos.forEach(video => watcher.observe(video));
+    } else {
+        demos.forEach(play);
+    }
 }
