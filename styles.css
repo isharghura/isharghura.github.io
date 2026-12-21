@@ -305,13 +305,6 @@ video.preview {
     font-weight: 600;
 }
 
-.earlier {
-    max-width: 760px;
-    margin: 16px 0 0;
-    font-size: 15px;
-    color: var(--muted);
-}
-
 /* Also list */
 .also-title {
     font-size: 15px;
