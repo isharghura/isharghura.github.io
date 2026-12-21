@@ -180,6 +180,28 @@ a.card:hover {
     padding: 16px 18px 18px;
 }
 
+/* Chalkalong spans the row: demo on the left, text on the right */
+.card.feature {
+    grid-column: 1 / -1;
+    flex-direction: row;
+}
+
+.card.feature .preview {
+    width: 55%;
+    flex-shrink: 0;
+    border-bottom: 0;
+    border-right: 1px solid var(--border);
+}
+
+.card.feature .card-body {
+    align-self: center;
+    padding: 24px 28px;
+}
+
+video.preview {
+    object-position: center;
+}
+
 .card-head {
     display: flex;
     align-items: center;
@@ -344,6 +366,20 @@ a.card.reveal.visible:hover {
 
     .grid {
         grid-template-columns: 1fr;
+    }
+
+    .card.feature {
+        flex-direction: column;
+    }
+
+    .card.feature .preview {
+        width: 100%;
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .card.feature .card-body {
+        padding: 16px 18px 18px;
     }
 
     .email {

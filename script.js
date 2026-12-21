@@ -33,3 +33,11 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
         observer.observe(el);
     });
 }
+
+// Respect reduced motion: show the poster instead of playing demo videos
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(video => {
+        video.removeAttribute('autoplay');
+        video.pause();
+    });
+}
