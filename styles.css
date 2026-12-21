@@ -260,6 +260,15 @@ a.card:hover {
     margin: 0;
 }
 
+.guitar p + p {
+    margin-top: 10px;
+}
+
+.more {
+    margin: 20px 0 0;
+    font-size: 15px;
+}
+
 footer {
     padding-top: 24px;
     border-top: 1px solid var(--border);
